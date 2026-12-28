@@ -49,40 +49,25 @@
       "id": "janeiro",
       "aba": "Janeiro",
       "titulo": "Janeiro 2027",
-      "descricao": "Vinte e dois eventos em dezessete datas, de 02 a 31/01, entre dias úteis e finais de semana.",
+      "descricao": "Treze eventos em onze datas, de 02 a 31/01, quase todos nos finais de semana.",
       "finaisDeSemana": [
         { "eventos": [
-          { "data": "2027-01-02", "nome": "Rapel no Rosto do Imperador" },
           { "data": "2027-01-02", "nome": "Rapel e Pêndulo na Pedra da Tartaruga" },
           { "data": "2027-01-03", "nome": "Trilha e Rapel ao Amanhecer no Morro Dois Irmãos" },
           { "data": "2027-01-03", "nome": "Trilha da Pedra do Telégrafo" } ] },
         { "eventos": [
           { "data": "2027-01-04", "nome": "Rapel e Pêndulo na Pedra da Tartaruga" } ] },
         { "eventos": [
-          { "data": "2027-01-05", "nome": "Rapel no Rosto do Imperador" } ] },
-        { "eventos": [
-          { "data": "2027-01-07", "nome": "Rapel no Rosto do Imperador" } ] },
-        { "eventos": [
           { "data": "2027-01-09", "nome": "Rapel e Pêndulo na Pedra da Tartaruga" },
-          { "data": "2027-01-10", "nome": "Rapel no Rosto do Imperador" },
           { "data": "2027-01-10", "nome": "Rapel no Balão" } ] },
-        { "eventos": [
-          { "data": "2027-01-15", "nome": "Rapel no Rosto do Imperador" } ] },
         { "eventos": [
           { "data": "2027-01-16", "nome": "Trilha e Rapel ao Amanhecer no Morro Dois Irmãos" },
           { "data": "2027-01-17", "nome": "Rapel na Cachoeira do Mendanha" } ] },
-        { "eventos": [
-          { "data": "2027-01-22", "nome": "Rapel no Rosto do Imperador" } ] },
         { "eventos": [
           { "data": "2027-01-23", "nome": "Rapel na Pedra do Pontal" },
           { "data": "2027-01-24", "nome": "Rapel e Pêndulo na Pedra da Tartaruga" },
           { "data": "2027-01-24", "nome": "Rafting" } ] },
         { "eventos": [
-          { "data": "2027-01-26", "nome": "Rapel no Rosto do Imperador" } ] },
-        { "eventos": [
-          { "data": "2027-01-29", "nome": "Rapel no Rosto do Imperador" } ] },
-        { "eventos": [
-          { "data": "2027-01-30", "nome": "Rapel no Rosto do Imperador" },
           { "data": "2027-01-30", "nome": "Trilha da Pedra do Telégrafo" },
           { "data": "2027-01-31", "nome": "Trilha e Rapel ao Amanhecer no Morro Dois Irmãos" } ] }
       ]
